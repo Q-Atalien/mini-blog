@@ -1,0 +1,18 @@
+.about {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about p {
+  color: #aaa;
+  margin-bottom: 2em;
+}
+
+.about a {
+  text-decoration: none;
+  display: block;
+  padding: 10px 15px;
+  margin-top: 15px;
+}
