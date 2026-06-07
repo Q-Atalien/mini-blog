@@ -92,8 +92,21 @@ textarea {
   background-color: #000;
 }
 
+.btn.btn_danger {
+  color: #721c24;
+  border-color: #721c24;
+}
+
 .btn.btn_danger:hover {
-  background-color: #ff0000;
+  background-color: #721c24;
+  border-color: #721c24;
+  color: #fff;
+}
+
+.btn.btn_outline.btn_danger:hover {
+  background-color: #721c24;
+  border-color: #721c24;
+  color: #fff;
 }
 
 button:disabled {
